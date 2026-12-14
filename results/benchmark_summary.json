@@ -1,0 +1,164 @@
+{
+  "variants": 4289934,
+  "motifs": 878,
+  "evals_billion": 3.767,
+  "gpu_kernel_ms": 1198.73,
+  "gpu_total_ms": 1423.83,
+  "cpu_1t_est_s": 580.5,
+  "cpu_8t_est_s": 115.0,
+  "speedup_1t": 484.3,
+  "speedup_8t": 95.9,
+  "max_gpu_cpu_err": 0.0,
+  "top_noncoding_pathogenic": [
+    {
+      "gene": "TKT",
+      "tf": "Hic1",
+      "chrom": "3",
+      "pos": "53233271",
+      "ref": "C",
+      "alt": "T",
+      "delta_pct": -0.2434,
+      "dlog10p": 3.1400000000000006
+    },
+    {
+      "gene": "CDKL5",
+      "tf": "Hic1",
+      "chrom": "X",
+      "pos": "18628607",
+      "ref": "G",
+      "alt": "A",
+      "delta_pct": -0.2434,
+      "dlog10p": 3.1400000000000006
+    },
+    {
+      "gene": "ATP7B",
+      "tf": "Hic1",
+      "chrom": "13",
+      "pos": "51937675",
+      "ref": "C",
+      "alt": "T",
+      "delta_pct": -0.2434,
+      "dlog10p": 3.1400000000000006
+    },
+    {
+      "gene": "RP1",
+      "tf": "DPRX",
+      "chrom": "8",
+      "pos": "54626214",
+      "ref": "A",
+      "alt": "T",
+      "delta_pct": 0.2042,
+      "dlog10p": 3.14
+    },
+    {
+      "gene": "TAF1",
+      "tf": "TBX5",
+      "chrom": "X",
+      "pos": "71377603",
+      "ref": "G",
+      "alt": "A",
+      "delta_pct": -0.2344,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "VWF",
+      "tf": "ASCL1",
+      "chrom": "12",
+      "pos": "6058047",
+      "ref": "G",
+      "alt": "T",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "RAPSN",
+      "tf": "ASCL1",
+      "chrom": "11",
+      "pos": "47449163",
+      "ref": "G",
+      "alt": "C",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "PAK3",
+      "tf": "ASCL1",
+      "chrom": "X",
+      "pos": "111194402",
+      "ref": "C",
+      "alt": "A",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "NLRP12",
+      "tf": "ASCL1",
+      "chrom": "19",
+      "pos": "53809586",
+      "ref": "C",
+      "alt": "G",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "NKX2-5",
+      "tf": "ASCL1",
+      "chrom": "5",
+      "pos": "173232740",
+      "ref": "G",
+      "alt": "C",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "LDLRAP1",
+      "tf": "ASCL1",
+      "chrom": "1",
+      "pos": "25553921",
+      "ref": "G",
+      "alt": "C",
+      "delta_pct": 0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "LDLR",
+      "tf": "ASCL1",
+      "chrom": "19",
+      "pos": "11105379",
+      "ref": "C",
+      "alt": "G",
+      "delta_pct": 0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "GCK",
+      "tf": "ASCL1",
+      "chrom": "7",
+      "pos": "44147649",
+      "ref": "C",
+      "alt": "G",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "FANCA",
+      "tf": "ASCL1",
+      "chrom": "16",
+      "pos": "89738711",
+      "ref": "G",
+      "alt": "C",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    },
+    {
+      "gene": "ENG",
+      "tf": "ASCL1",
+      "chrom": "9",
+      "pos": "127818328",
+      "ref": "C",
+      "alt": "A",
+      "delta_pct": -0.2113,
+      "dlog10p": 3.1100000000000003
+    }
+  ]
+}

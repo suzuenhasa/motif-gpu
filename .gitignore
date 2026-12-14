@@ -1,0 +1,10 @@
+build/
+data/
+motif-gpu
+*.o
+*.tsv
+*.vcf
+*.vcf.gz
+*.fa
+*.fa.gz
+__pycache__/
